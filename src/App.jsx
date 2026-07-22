@@ -148,8 +148,8 @@ export default function App() {
           <span className="brand-mark">⌗</span>
           <span className="brand-name">Page Extractor</span>
         </div>
-        <a className="hero-credit" href="https://digitalheroesco.com" target="_blank" rel="noopener noreferrer">
-          Built for Digital Heroes
+        <a className="hero-credit" href="https://aws.amazon.com" target="_blank" rel="noopener noreferrer">
+          Built for Cloud project
         </a>
       </header>
 
@@ -243,8 +243,8 @@ export default function App() {
           <span className="footer-name">Built by — <strong>{AUTHOR_NAME}</strong></span>
           <a className="footer-email" href={`mailto:${AUTHOR_EMAIL}`}>{AUTHOR_EMAIL}</a>
         </div>
-        <a className="hero-credit footer-credit" href="https://digitalheroesco.com" target="_blank" rel="noopener noreferrer">
-          Built for Digital Heroes
+        <a className="hero-credit footer-credit" href="https://aws.amazon.com" target="_blank" rel="noopener noreferrer">
+          Built for Cloud Project
         </a>
       </footer>
     </>
